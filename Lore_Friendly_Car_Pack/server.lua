@@ -10,16 +10,17 @@ Citizen.CreateThread(function()
         print("-----------------------------------------------------")
     end
     if GetCurrentResourceName() == 'Lore_Friendly_Car_Pack' then
-        function checkVersion(_, responseText)
+        function checkVersion(statusCode, responseText)
             curVersion = GetResourceMetadata(GetCurrentResourceName(), 'version', 0)
+            latestVersion = responseText:match("\nversion%s*['\"]([^'\"]+)['\"]")
 
-            if curVersion ~= responseText and tonumber(curVersion) < tonumber(responseText) then
+            if tonumber(curVersion) < tonumber(latestVersion) then
                 print("      _/_/_/    _/_/_/ ║                   Hey there! Yeah you, thanks for using my Lore Friendly Car Pack!")
                 print("   _/        _/        ║")
                 print("    _/_/    _/         ║")
                 print("       _/  _/          ║                       Uh Oh! Looks like Lore Friendly Car Pack is outdated")
-                print("_/_/_/      _/_/_/     ║ Should be: "..responseText..", currently is: "..curVersion..". Please update it from https://github.com"..updatePath.."")
-            elseif tonumber(curVersion) > tonumber(responseText) then
+                print("_/_/_/      _/_/_/     ║ Should be: "..latestVersion..", currently is: "..curVersion..". Please update it from https://github.com"..updatePath.."")
+            elseif tonumber(curVersion) > tonumber(latestVersion) then
                 print("      _/_/_/    _/_/_/ ║                   Hey there! Yeah you, thanks for using my Lore Friendly Car Pack!")
                 print("   _/        _/        ║")
                 print("    _/_/    _/         ║")
@@ -35,5 +36,5 @@ Citizen.CreateThread(function()
         end
     end
 
-    PerformHttpRequest("https://raw.githubusercontent.com"..updatePath.."/main/Lore_Friendly_Car_Pack/version", checkVersion, "GET")
+    PerformHttpRequest("https://raw.githubusercontent.com"..updatePath.."/main/Lore_Friendly_Car_Pack/fxmanifest.lua", checkVersion, "GET")
 end)

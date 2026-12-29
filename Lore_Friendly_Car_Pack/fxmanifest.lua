@@ -14,9 +14,6 @@ client_scripts {
 
 files {
     'data/**/*.meta',
-    'data/**/*.xml',
-    'data/**/*.dat',
-    'data/**/*.ytyp',
     'audio/audioconfig/*.dat151.rel',
     'audio/audioconfig/*.dat151.nametable',
     'audio/audioconfig/*.dat54.rel',
@@ -26,7 +23,6 @@ files {
     'audio/sfx/**/*.awc'
 }
 
-server_script 'versioncheck.lua'
 data_file 'HANDLING_FILE' 'data/**/*.meta'
 data_file 'VEHICLE_METADATA_FILE' 'data/**/*.meta'
 data_file 'CARCOLS_FILE' 'data/**/*.meta'
