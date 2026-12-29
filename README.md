@@ -1,5 +1,6 @@
 # FiveM Lore Friendly Pack
-![GitHub Repo stars](https://img.shields.io/github/stars/SpiritsCreations/FiveM-Lore-Friendly-Car-Pack?style=for-the-badge)
+
+![GitHub Repo Stars](https://img.shields.io/github/stars/SpiritsCreations/FiveM-Lore-Friendly-Car-Pack?style=for-the-badge)
 ![Issues](https://img.shields.io/github/issues/SpiritsCreations/FiveM-Lore-Friendly-Car-Pack?style=for-the-badge&logo=github)
 ![Car Menu](https://img.shields.io/badge/Vehicles%20As%20of%20Now-71-brightgreen?style=for-the-badge)
 ![Car Menu](https://img.shields.io/badge/Wheel%20Packs%20As%20of%20Now-6-brightgreen?style=for-the-badge)
@@ -8,11 +9,14 @@
 If some Vehicles don't load, it is possible it is due to your Game Build, if so add the following or change the following via the server.cfg
 
 Previous
-```
+
+```text
 sv_enforceGameBuild 3095 #mp2023_02 - The Chop Shop
 ```
+
 Updated
-```
+
+```text
 sv_enforceGameBuild 3751 #mp2025_02 - A Safehouse in the Hills
 ```
 
@@ -21,22 +25,25 @@ A collection of **Lore-Friendly** vehicles from [GTA5-Mods](https://gta5-mods.co
 * **Most** models run at <40 MiB of physical memory.
 * Most handling files are **Lore Friendly**. Feel free to make a PR if you fix handling on one of the featured vehicles.
 
-* # Install
+# Install
+
 * Drag and drop
 * Ensure **Lore-Friendly-Car-Pack**
 
 # Important ⚠️
+
 * All credits to go the original creators of these vehicles. These vehicles may be removed from the pack if the owners will it.
 * Treat all vehicles in this pack as the following: *Modifying this package and it's contents except the text data such as handling, meta files and mod-kit, uploading or hosting it elsewhere as is or in a modified state and selling, paywalling or monetizing in any shape or form is prohibited.*
 * Most of these cannot be used as one of one's or as donator cars.
 
 # Support
+
 * I will not **Offer Support** on any of the vehicles within this pack, everything on my part is within the README. All Vehicles are tested prior to uploading or updating. If you want to change any **Handling Files**, you need to configure it yourself.*
 
-<center><h1>All included cars with pictures and spawn codes</h1></center>
+# All included cars with pictures and spawn codes
 
-| Car Name | Spawn Code  | Link to Picture | Author | Authors Download Link | Status | Extra Notes |
-| :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Car Name | Spawn Code | Link to Picture | Author | Authors Download Link | Status |
+| :-: | :-: | :-: | :-: | :-: | :-: |
 | **6STR Annis ZR380 Custom** | zr3806str | ![Picture](./Image/zr3806str.webp) | GTAWiseGuy | [5MODS Link](https://www.gta5-mods.com/vehicles/6str-annis-zr380-custom-add-on-tuning) | ✔️ |
 | **6STR Benefactor Schwartzer 'Aggressor' Custom** | schwarzer2 | ![Picture](./Image/schwarzer2.webp) | GTAWiseGuy | [5MODS Link](https://www.gta5-mods.com/vehicles/6str-benefactor-schwartzer-aggressor-custom-add-on-tuning) | ✔️ |
 | **6STR Bravado Gauntlet Custom** | gauntlet6str | ![Picture](./Image/gauntlet6str.webp) | GTAWiseGuy | [5MODS Link](https://www.gta5-mods.com/vehicles/6str-bravado-gauntlet-custom-add-on-tuning) | ✔️ |
@@ -50,6 +57,7 @@ A collection of **Lore-Friendly** vehicles from [GTA5-Mods](https://gta5-mods.co
 | **Annis Elegy RH6** | elegyrh6 | ![Picture](./Image/elegyrh6.webp) | Boywond | [5MODS Link](https://www.gta5-mods.com/vehicles/annis-elegy-rh6-add-on-tuning-liveries-sounds) | ✔️ |
 | **Annis Elegy RH7** | elegyrh7 | ![Picture](./Image/elegyrh7.webp) | AbsolutelyHalal | [5MODS Link](https://www.gta5-mods.com/search/Elegy+RH-7) | ✔️ |
 | **Annis Elegy RH8-X** | elegyx | ![Picture](./Image/elegyx.webp) | LamboFreak | [5MODS Link](https://www.gta5-mods.com/vehicles/annis-elegy-rh8-x-add-on-sounds) | ✔️ |
+| **Annis Roxanne** | roxanne | ![Picture](./Image/roxanne.webp) | TGIJ | [5MODS Link](https://www.gta5-mods.com/vehicles/annis-roxanne-add-on-tuning-sounds-liveries) | ✔️ |
 | **Annis ZR-250 "Savestra"** | zr250 | ![Picture](./Image/zr250.webp) | Boywond | [5MODS Link](https://www.gta5-mods.com/vehicles/annis-zr-250-savestra-add-on-tuning-liveries-sounds) | ✔️ |
 | **Annis ZR390** | zr390 | ![Picture](./Image/zr390.webp) | IGnoTon | [5MODS Link](https://www.gta5-mods.com/vehicles/annis-zr390) | ✔️ |
 | **Benefactor Dubsta 4x4** | dubsta4x4 | ![Picture](./Image/dubsta4x4.webp) | Murciélago | [5MODS Link](https://www.gta5-mods.com/vehicles/benefactor-dubsta-4x4) | ✔️ |
@@ -111,13 +119,10 @@ A collection of **Lore-Friendly** vehicles from [GTA5-Mods](https://gta5-mods.co
 | **Vulcar Zodiac** | zodiacr | ![Picture](./Image/zodiacr.webp) | Boywond | [5MODS Link](https://www.gta5-mods.com/vehicles/vulcar-zodiac-pack-add-on-tuning-liveries-sounds) | ✔️ |
 | **Zircoflow Stratum** | stratumc | ![Picture](./Image/stratumc.webp) | LamboFreak | [5MODS Link](https://www.gta5-mods.com/vehicles/zircoflow-stratum) | ✔️ |
 
-
-
-
-
 # Lore Friendly Rim Pack
-| Rim Set | Link to Picture | Author | Authors Download Link | Status | Extra Notes |
-| :-: | :-: | :-: | :-: | :-: | :-: |
+
+| Rim Set | Link to Picture | Author | Authors Download Link | Status |
+| :-: | :-: | :-: | :-: | :-: |
 | **Lore Friendly + Neon Wheels Pack** | ![Picture](./Image/LoreFriendlyNeonWheelsPack.webp) | microoowave | [5MODS Link](https://www.gta5-mods.com/vehicles/lore-friendly-neon-wheel-pack-sp-fivem-add-on) | ✔️ |
 | **Lore Friendly Bikes Wheels Pack** | ![Picture](./Image/LoreFriendlyBikesWheelsPack.webp) | Ydrop | [5MODS Link](https://www.gta5-mods.com/vehicles/lore-friendly-bikes-wheels-addon) | ✔️ |
 | **Lore Friendly Muscle Wheels Pack** | ![Picture](./Image/LoreFriendlyMuscleWheelsPack.webp) | RooST4R | [5MODS Link](https://www.gta5-mods.com/vehicles/lore-friendly-muscle-wheels-pack-roosterthegamer) | ✔️ |

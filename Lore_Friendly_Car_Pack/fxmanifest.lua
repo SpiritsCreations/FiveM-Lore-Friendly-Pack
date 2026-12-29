@@ -54,6 +54,11 @@ data_file 'AUDIO_GAMEDATA' 'audio/audioconfig/elegyx_game.dat'
 data_file 'AUDIO_SOUNDDATA' 'audio/audioconfig/elegyx_sounds.dat'
 data_file 'AUDIO_WAVEPACK' 'audio/sfx/dlc_elegyx'
 
+-- Annis Roxanne --
+data_file 'AUDIO_GAMEDATA' 'audio/audioconfig/roxanne_game.dat'
+data_file 'AUDIO_SOUNDDATA' 'audio/audioconfig/roxanne_sounds.dat'
+data_file 'AUDIO_WAVEPACK' 'audio/sfx/dlc_roxanne'
+
 -- Annis ZR-250 Savestra --
 data_file 'AUDIO_GAMEDATA' 'audio/audioconfig/zr250_game.dat'
 data_file 'AUDIO_SOUNDDATA' 'audio/audioconfig/zr250_sounds.dat'
