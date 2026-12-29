@@ -13,7 +13,7 @@ sv_enforceGameBuild 3095 #mp2023_02 - The Chop Shop
 ```
 Updated
 ```
-sv_enforceGameBuild 3258 #mp2024_01 - Bottom Dollar Bounties
+sv_enforceGameBuild 3751 #mp2025_02 - A Safehouse in the Hills
 ```
 
 A collection of **Lore-Friendly** vehicles from [GTA5-Mods](https://gta5-mods.com/). This pack features a mixture of add-on/replace aswell as tuning cars. Some also feature custom sounds, Custom sounds built into the FxManifest.
@@ -46,8 +46,9 @@ A collection of **Lore-Friendly** vehicles from [GTA5-Mods](https://gta5-mods.co
 | **6STR Pegassi Tempesta Custom** | tempesta2 | ![Picture](./Image/tempesta2.webp) | GTAWiseGuy | [5MODS Link](https://www.gta5-mods.com/vehicles/6str-pegassi-tempesta-custom-tuners-outlaws-add-on-tuneable) | ✔️ |
 | **6STR Ubermacht Sentinel Classic Custom** | sentinel6str2 | ![Picture](./Image/sentinel6str2.webp) | GTAWiseGuy | [5MODS Link](https://www.gta5-mods.com/vehicles/6str-ubermacht-sentinel-classic-custom-add-on-tuning) | ✔️ |
 | **6STR Vapid Drift Ellie Custom** | ellie6str | ![Picture](./Image/ellie6str.webp) | GTAWiseGuy | [5MODS Link](https://www.gta5-mods.com/vehicles/6str-vapid-drift-ellie-custom-add-on-tuning) | ✔️ |
-| **Annis Elegy RH4** | elegyrh4 | ![Picture](./Image/elegyrh4.webp) | Boywond | [5MODS Link](https://www.gta5-mods.com/vehicles/annis-elegy-rh4-add-on-tuning-liveries-sounds) | ✔️ |
+| **Annis Elegy RH4** | rh4 | ![Picture](./Image/elegyrh4.webp) | Boywond | [5MODS Link](https://www.gta5-mods.com/vehicles/annis-elegy-rh4-add-on-tuning-liveries-sounds) | ✔️ |
 | **Annis Elegy RH6** | elegyrh6 | ![Picture](./Image/elegyrh6.webp) | Boywond | [5MODS Link](https://www.gta5-mods.com/vehicles/annis-elegy-rh6-add-on-tuning-liveries-sounds) | ✔️ |
+| **Annis Elegy RH7** | elegyrh7 | ![Picture](./Image/elegyrh7.webp) | AbsolutelyHalal | [5MODS Link](https://www.gta5-mods.com/search/Elegy+RH-7) | ✔️ |
 | **Annis Elegy RH8-X** | elegyx | ![Picture](./Image/elegyx.webp) | LamboFreak | [5MODS Link](https://www.gta5-mods.com/vehicles/annis-elegy-rh8-x-add-on-sounds) | ✔️ |
 | **Annis ZR-250 "Savestra"** | zr250 | ![Picture](./Image/zr250.webp) | Boywond | [5MODS Link](https://www.gta5-mods.com/vehicles/annis-zr-250-savestra-add-on-tuning-liveries-sounds) | ✔️ |
 | **Annis ZR390** | zr390 | ![Picture](./Image/zr390.webp) | IGnoTon | [5MODS Link](https://www.gta5-mods.com/vehicles/annis-zr390) | ✔️ |

@@ -44,6 +44,11 @@ data_file 'AUDIO_GAMEDATA' 'audio/audioconfig/elegyrh6_game.dat'
 data_file 'AUDIO_SOUNDDATA' 'audio/audioconfig/elegyrh6_sounds.dat'
 data_file 'AUDIO_WAVEPACK' 'audio/sfx/dlc_rh6elegy'
 
+-- Annis Elegy RH7 --
+data_file 'AUDIO_GAMEDATA' 'audio/audioconfig/elegyrh7_game.dat'
+data_file 'AUDIO_SOUNDDATA' 'audio/audioconfig/elegyrh7_sounds.dat'
+data_file 'AUDIO_WAVEPACK' 'audio/sfx/dlc_rh7elegy'
+
 -- Annis Elegy RH8-X --
 data_file 'AUDIO_GAMEDATA' 'audio/audioconfig/elegyx_game.dat'
 data_file 'AUDIO_SOUNDDATA' 'audio/audioconfig/elegyx_sounds.dat'
