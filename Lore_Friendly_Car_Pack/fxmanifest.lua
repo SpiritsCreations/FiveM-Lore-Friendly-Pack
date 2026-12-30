@@ -4,7 +4,7 @@ games { 'rdr3', 'gta5' }
 author 'SpiritsCreations'
 description 'Lore-Friendly Car Pack'
 repository 'https://github.com/SpiritsCreations/FiveM-Lore-Friendly-Car-Pack/Lore_Friendly_Car_Pack'
-version '1.2'
+version '1.3'
 
 server_script 'server.lua'
 
@@ -73,6 +73,21 @@ data_file 'AUDIO_WAVEPACK' 'audio/sfx/dlc_kriegerc'
 data_file 'AUDIO_GAMEDATA' 'audio/audioconfig/sancy_game.dat'
 data_file 'AUDIO_SOUNDDATA' 'audio/audioconfig/sancy_sounds.dat'
 data_file 'AUDIO_WAVEPACK' 'audio/sfx/dlc_sancy'
+
+-- Bravado Banshee GTS Custom --
+data_file 'AUDIO_GAMEDATA' 'audio/audioconfig/banshee3c_game.dat'
+data_file 'AUDIO_SOUNDDATA' 'audio/audioconfig/banshee3c_sounds.dat'
+data_file 'AUDIO_WAVEPACK' 'audio/sfx/dlc_banshee3c'
+
+-- Bravado Banshee Phase One --
+data_file 'AUDIO_GAMEDATA' 'audio/audioconfig/bansheepo_game.dat'
+data_file 'AUDIO_SOUNDDATA' 'audio/audioconfig/bansheepo_sounds.dat'
+data_file 'AUDIO_WAVEPACK' 'audio/sfx/dlc_bansheepo'
+
+-- Bravado Buffalo Heist & Bravado Buffalo ST & Bravado Gauntlet Hellfire CTX --
+data_file 'AUDIO_GAMEDATA' 'audio/audioconfig/lg247hemi57_game.dat'
+data_file 'AUDIO_SOUNDDATA' 'audio/audioconfig/lg247hemi57_sounds.dat'
+data_file 'AUDIO_WAVEPACK' 'audio/sfx/dlc_lg247hemi57'
 
 -- Bravado Buffalo Hellhound --
 data_file 'AUDIO_GAMEDATA' 'audio/audioconfig/buffaloh_game.dat'

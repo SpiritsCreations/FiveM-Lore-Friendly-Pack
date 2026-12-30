@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CVehicleModelInfoVariation>
+	<variationData>
+		<Item>
+			<modelName>banshee3c</modelName>
+			<colors>
+				<Item>
+				<indices content="char_array" > 
+					1
+					27
+					0
+					120
+					27
+					27
+				</indices>
+				<liveries>
+					<Item value="false" />
+					<Item value="false" />
+					<Item value="false" />
+					<Item value="false" />
+					<Item value="false" />
+					<Item value="false" />
+					<Item value="false" />
+					<Item value="false" />
+				</liveries>
+			</Item>
+			</colors>
+			<kits>
+			<Item>7768_banshee3c_modkit</Item>
+			</kits>
+			<windowsWithExposedEdges />
+			<plateProbabilities>
+			<Probabilities>
+				<Item>
+					<Name>Standard White</Name>
+					<Value value="20" />
+				</Item>
+				<Item>
+					<Name>White Plate 2</Name>
+					<Value value="20" />
+				</Item>
+				<Item>
+					<Name>Blue Plate</Name>
+					<Value value="20" />
+				</Item>
+				<Item>
+					<Name>Yellow Plate</Name>
+					<Value value="20" />
+				</Item>
+				<Item>
+					<Name>yankton plate</Name>
+					<Value value="20" />
+				</Item>
+				</Probabilities>
+			</plateProbabilities>
+			<lightSettings value="1" />
+			<sirenSettings value="0" />
+		</Item>
+	</variationData>
+</CVehicleModelInfoVariation>

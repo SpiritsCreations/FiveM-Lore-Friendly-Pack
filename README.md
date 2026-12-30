@@ -2,7 +2,7 @@
 
 ![GitHub Repo Stars](https://img.shields.io/github/stars/SpiritsCreations/FiveM-Lore-Friendly-Car-Pack?style=for-the-badge)
 ![Issues](https://img.shields.io/github/issues/SpiritsCreations/FiveM-Lore-Friendly-Car-Pack?style=for-the-badge&logo=github)
-![Car Menu](https://img.shields.io/badge/Vehicles%20As%20of%20Now-72-brightgreen?style=for-the-badge)
+![Car Menu](https://img.shields.io/badge/Vehicles%20As%20of%20Now-93-brightgreen?style=for-the-badge)
 ![Car Menu](https://img.shields.io/badge/Wheel%20Packs%20As%20of%20Now-6-brightgreen?style=for-the-badge)
 ==========================
 
@@ -63,8 +63,28 @@ A collection of **Lore-Friendly** vehicles from [GTA5-Mods](https://gta5-mods.co
 | **Benefactor Dubsta 4x4** | dubsta4x4 | ![Picture](./Image/dubsta4x4.webp) | Murciélago | [5MODS Link](https://www.gta5-mods.com/vehicles/benefactor-dubsta-4x4) | ✔️ |
 | **Benefactor Krieger BPX-32B** | kriegerc | ![Picture](./Image/kriegerc.webp) | Boywond | [5MODS Link](https://www.gta5-mods.com/vehicles/benefactor-krieger-bpx-32b-add-on-tuning-liveries-sounds) | ✔️ |
 | **Bordeaux Sancy B4** | sancyb4 | ![Picture](./Image/sancyb4.webp) | Boywond | [5MODS Link](https://www.gta5-mods.com/vehicles/bordeaux-sancy-b4-add-on-tuning-liveries-sounds) | ✔️ |
+| **Bravado Banshee GTS Custom** | banshee3c | ![Picture](./Image/banshee3c.webp) | Silentm503 | [5MODS Link](https://www.gta5-mods.com/vehicles/banshee-gts-custom-add-on-tuning-template) | ✔️ |
+| **Bravado Banshee Phase One** | bansheepo | ![Picture](./Image/bansheepo.webp) | Boywond | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-banshee-phase-one-add-on-tuning-liveries) | ✔️ |
+| **Bravado Bison XL Utility** | bisonutil | ![Picture](./Image/bisonutil.webp) | TheF3nt0n | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-bison-xl-utility-add-on) | ✔️ |
+| **Bravado Buffalo FK** | buffalo5fk | ![Picture](./Image/buffalo5fk.webp) | Danke316 | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-buffalo-fk-add-on-five-m-lod-tuning-liverys) | ✔️ |
+| **Bravado Buffalo Heist** | gstbuf1 | ![Picture](./Image/gstbuf1.webp) | GOM | [5MODS Link](https://www.gta5-mods.com/vehicles/buffalo-heist-addon) | ✔️ |
+| **Bravado Buffalo Hellfire** | buffalo4h | ![Picture](./Image/buffalo4h.webp) | MMTGarage | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-buffalo-hellfire-add-on-tuning) | ✔️ |
 | **Bravado Buffalo Hellhound** | buffaloh | ![Picture](./Image/buffaloh.webp) | LamboFreak | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-buffalo-hellhound-add-on-sounds) | ✔️ |
+| **Bravado Buffalo SL** | buffalosl | ![Picture](./Image/buffalosl.webp) | Officer Failz | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-buffalo-ls-add-on) | ✔️ |
+| **Bravado Buffalo ST** | gstbufst1 | ![Picture](./Image/gstbufst1.webp) | GOM | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-buffalo-st-add-on-scratch-made-tuning-lods-liveries-sound-fivem) | ✔️ |
+| **Bravado Buffalo SXT** | vd_buffalo4 | ![Picture](./Image/vd_buffalo4.webp) | ziemson00 | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-buffalo-sxt) | ✔️ |
+| **Bravado Buffalo SXT Hellfire** | vd_buffalo4h | ![Picture](./Image/vd_buffalo4h.webp) | ziemson00 | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-buffalo-sxt-add-on-fivem-tuning) | ✔️ |
+| **Bravado Gauntlet Classic** | gauntletc | ![Picture](./Image/gauntletc.webp) | Boywond | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-gauntlet-classic-add-on-liveries-template) | ✔️ |
+| **Bravado Gauntlet Convertible** | gconv | ![Picture](./Image/gconv.webp) | GOM | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-gauntlet-convertible-add-on-tuning) | ✔️ |
+| **Bravado Gauntlet Hellfire** | gauntlet4c | ![Picture](./Image/gauntlet4c.webp) | siavash mb | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-gauntlet-hellfire-2-0-add-on) | ✔️ |
+| **Bravado Gauntlet Hellfire CTX** | gstghell1 | ![Picture](./Image/gstghell1.webp) | GOM | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-hellfire-ctx-add-on-tuning) | ✔️ |
+| **Bravado Gauntlet Hellhound** | hellhound | ![Picture](./Image/gresleyh.webp) | Boywond | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-gauntlet-hellhound) | ✔️ |
+| **Bravado Gauntlet S** | gauntlets | ![Picture](./Image/gauntlets.webp) | Boywond | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-gresley-hellhound-add-on-sounds) | ✔️ |
+| **Bravado Gauntlet STX** | gauntletstx | ![Picture](./Image/gauntletstx.webp) | Algonquin Hood | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-gauntlet-stx) | ✔️ |
+| **Bravado Greenwood** | gwood | ![Picture](./Image/gwood.webp) | TheGoldenRetriever19 | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-greenwood-1980s-addon-liveries) | ✔️ |
 | **Bravado Gresley Hellhound** | gresleyh | ![Picture](./Image/gresleyh.webp) | LamboFreak | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-gresley-hellhound-add-on-sounds) | ✔️ |
+| **Bravado Howitzer** | howitzer | ![Picture](./Image/howitzer.webp) | 13Stewartc | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-howitzer-pack-add-on-tuning) | ✔️ |
+| **Bravado Recursion** | recursion | ![Picture](./Image/recursion.webp) | Dani02 | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-recursion-addon) | ✔️ |
 | **Bravado Verlierer GT** | verlierergt | ![Picture](./Image/verlierergt.webp) | Boywond | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-verlierer-gt-add-on-liveries) | ✔️ |
 | **Bravado Vulture** | vulture | ![Picture](./Image/vulture.webp) | Boywond | [5MODS Link](https://www.gta5-mods.com/vehicles/bravado-vulture-add-on-tuning-liveries-sounds) | ✔️ |
 | **Declasse Restomod Tampa** | tampar | ![Picture](./Image/tampar.webp) | LamboFreak | [5MODS Link](https://www.gta5-mods.com/vehicles/declasse-restomod-tampa-add-on-sounds) | ✔️ |
